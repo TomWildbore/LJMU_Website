@@ -1,0 +1,124 @@
+/* Set dark background with white text globally */
+body {
+  background-color: #283579 !important;
+  color: #ffffff !important;
+  font-family: Arial, sans-serif;
+}
+
+header{
+  background-color: #283579 !important;
+  color: #ffffff !important;
+  border-bottom: 1px solid #5ad5c9;
+}
+
+/* Headings */
+h1, h2, h3, h4, h5, h6 {
+  color: #ffffff;
+}
+
+/* Navbar links */
+.nav-link {
+  color: #5ad5c9 !important;
+}
+
+.nav-link:hover {
+  color: #ffffff !important;
+}
+
+/* Card styling (white content blocks) */
+.card, .card-body, .card-header {
+  background-color: #5ad5c9 !important;
+  color: #283579 !important;
+  border: none;
+  border-radius: 0.5rem;
+}
+
+/* Forms */
+label, .form-label {
+  color: #ffffff !important;
+}
+
+input[type="text"],
+input[type="password"],
+textarea,
+select {
+  background-color: #ffffff !important;
+  color: #283579 !important;
+  border: 1px solid #ccc !important;
+}
+
+input::placeholder {
+  color: #888;
+}
+
+/* Buttons */
+.btn {
+  font-weight: 600;
+}
+
+.btn-home{
+  float:right;
+  position: absolute;
+}
+.btn-primary {
+  background-color: #5ad5c9 !important;
+  border-color: #5ad5c9 !important;
+  color: #283579 !important;
+}
+
+.btn-primary:hover {
+  background-color: #48c2b4 !important;
+  border-color: #48c2b4 !important;
+}
+
+.btn-secondary {
+  background-color: #ffffff !important;
+  border-color: #ffffff !important;
+  color: #182856 !important;
+}
+
+.btn-secondary:hover {
+  background-color: #e5e5e5 !important;
+  border-color: #e5e5e5 !important;
+}
+
+.btn-success {
+  background-color: #5ad5c9 !important;
+  border-color: #5ad5c9 !important;
+  color: #283579 !important;
+}
+
+.btn-info {
+  background-color: #283579 !important;
+  border-color: #283579 !important;
+  color: #ffffff !important;
+}
+
+.btn-outline-danger {
+  color: #dc3545 !important;
+  border-color: #dc3545 !important;
+}
+
+.btn-outline-danger:hover {
+  background-color: #dc3545 !important;
+  color: white !important;
+}
+
+/* img */
+
+.logo{
+  float:left;
+  width: 30%;
+  height: 50%;
+}
+
+/* Footer */
+footer {
+  background-color: #283579 !important;
+  color: #ffffff !important;
+  border-top: 1px solid #5ad5c9;
+  position: absolute;
+  bottom:0;
+  width: 100%;
+  padding: 1rem;
+}
